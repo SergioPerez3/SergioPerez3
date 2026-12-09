@@ -42,6 +42,15 @@ Aplicación web del marketplace, donde los usuarios pueden explorar, buscar y ge
 Aplicación Pokédex con listado, búsqueda y vista de detalle por Pokémon.
 `React` `API REST`
 
+### 🎨 Webs visuales · HTML, CSS y JS
+
+Webs informativas para negocios locales: rápidas, animadas y sin backend, listas para añadir reservas o pagos cuando el negocio lo necesite. Diseño con apoyo de IA e imágenes generadas con IA.
+
+| [VALHALLA](https://sergioperez3.github.io/VALHALLA/) | [KAIJU](https://sergioperez3.github.io/KAIJU/) | [LUMEN](https://sergioperez3.github.io/LUMEN-Performance-Cars/) | [Baan Nam](https://sergioperez3.github.io/baan-nam/) |
+|:---:|:---:|:---:|:---:|
+| <a href="https://sergioperez3.github.io/VALHALLA/"><img src="https://raw.githubusercontent.com/SergioPerez3/VALHALLA/main/media/puertas.jpg" width="180"></a> | <a href="https://sergioperez3.github.io/KAIJU/"><img src="https://raw.githubusercontent.com/SergioPerez3/KAIJU/main/media/barra.jpg" width="180"></a> | <a href="https://sergioperez3.github.io/LUMEN-Performance-Cars/"><img src="https://raw.githubusercontent.com/SergioPerez3/LUMEN-Performance-Cars/main/media/corvette.jpg" width="180"></a> | <a href="https://sergioperez3.github.io/baan-nam/"><img src="https://raw.githubusercontent.com/SergioPerez3/baan-nam/main/media/portada.jpg" width="180"></a> |
+| Gimnasio | Restaurante | Concesionario | Alojamiento |
+
 ## 🎓 Formación
 
 - Bootcamp de desarrollo full-stack · Neoland
