@@ -54,6 +54,7 @@ Webs informativas para negocios locales: rápidas, animadas y sin backend, lista
 ## 🎓 Formación
 
 - Bootcamp de desarrollo full-stack · Neoland
+- Informático junior · Soporte técnico · nov 2026 – actualidad
 - Máster de IA (en curso)
 
 ## 📫 Hablemos
